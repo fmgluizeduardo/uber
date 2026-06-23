@@ -1,0 +1,33 @@
+{
+  "name": "controle-uber",
+  "private": true,
+  "version": "3.6.0",
+  "description": "🚗 App completo para motoristas de Uber controlarem ganhos, combustível, rentabilidade, metas, ranking, cronômetro e IA. 100% gratuito.",
+  "author": {
+    "name": "Luiz \"FMG\" Eduardo",
+    "contact": "(17) 98139-1882"
+  },
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/build-pages.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^1.21.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.17",
+    "@types/node": "22.19.17",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "5.1.1",
+    "tailwindcss": "4.1.17",
+    "typescript": "5.9.3",
+    "vite": "7.3.2",
+    "vite-plugin-singlefile": "2.3.0"
+  }
+}

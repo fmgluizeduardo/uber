@@ -1,0 +1,29 @@
+# ═══════════════════════════════════════════════════════════════
+# CONFIGURAÇÃO DO GITHUB PAGES
+# ═══════════════════════════════════════════════════════════════
+# Desativa o processamento Jekyll (Markdown) para o GitHub Pages
+# servir o arquivo HTML estático diretamente.
+# ═══════════════════════════════════════════════════════════════
+
+include:
+  - "_config.yml"
+  - "index.html"
+
+exclude:
+  - "node_modules"
+  - "src"
+  - "vite.config.ts"
+  - "tsconfig.json"
+  - "package.json"
+  - "package-lock.json"
+  - ".env"
+  - ".gitignore"
+  - "README.md"
+  - "MANUAL.md"
+  - "CHANGELOG.md"
+  - "IMPROVEMENTS.md"
+  - "github-pages-deploy.sh"
+
+# Ignora completamente o processamento Jekyll
+markdown: none
+plugins: []
